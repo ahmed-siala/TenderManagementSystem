@@ -1,0 +1,965 @@
+[
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.AiController",
+    "Method": "ExtractOpportunity",
+    "RelativePath": "api/ai/extract-opportunity",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Auth.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Auth.AuthResponse, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.AuthController",
+    "Method": "Register",
+    "RelativePath": "api/Auth/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Auth.RegisterRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Auth.AuthResponse, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.OpportunitiesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Opportunities",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[System.Collections.Generic.IReadOnlyList\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Opportunities.OpportunityReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.OpportunitiesController",
+    "Method": "Create",
+    "RelativePath": "api/Opportunities",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Opportunities.CreateOpportunityRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Opportunities.OpportunityReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.OpportunitiesController",
+    "Method": "GetById",
+    "RelativePath": "api/Opportunities/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Opportunities.OpportunityReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.OpportunitiesController",
+    "Method": "Update",
+    "RelativePath": "api/Opportunities/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Opportunities.UpdateOpportunityRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Opportunities.OpportunityReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.OpportunitiesController",
+    "Method": "Delete",
+    "RelativePath": "api/Opportunities/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.OpportunitiesController",
+    "Method": "Import",
+    "RelativePath": "api/Opportunities/import",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Opportunities.ImportOpportunityResponse, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.OrdersController",
+    "Method": "GetAll",
+    "RelativePath": "api/Orders",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.OrdersController",
+    "Method": "GetById",
+    "RelativePath": "api/Orders/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.OrdersController",
+    "Method": "Assign",
+    "RelativePath": "api/Orders/{id}/assign",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Orders.AssignOrderRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.OrdersController",
+    "Method": "CreateFromQuote",
+    "RelativePath": "api/Orders/from-quote",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Orders.CreateOrderFromQuoteRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.OrdersController",
+    "Method": "GetMyOrders",
+    "RelativePath": "api/Orders/my",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.ProcurementRequestsController",
+    "Method": "GetAll",
+    "RelativePath": "api/ProcurementRequests",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[System.Collections.Generic.IReadOnlyList\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Procurement.ProcurementRequestReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.ProcurementRequestsController",
+    "Method": "Create",
+    "RelativePath": "api/ProcurementRequests",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Procurement.CreateProcurementRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Procurement.ProcurementRequestReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.ProcurementRequestsController",
+    "Method": "GetById",
+    "RelativePath": "api/ProcurementRequests/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Procurement.ProcurementRequestReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.ProcurementRequestsController",
+    "Method": "Update",
+    "RelativePath": "api/ProcurementRequests/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Procurement.UpdateProcurementRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Procurement.ProcurementRequestReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.ProcurementRequestsController",
+    "Method": "Delete",
+    "RelativePath": "api/ProcurementRequests/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.ProcurementRequestsController",
+    "Method": "ChangeStatus",
+    "RelativePath": "api/ProcurementRequests/{id}/status",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Procurement.ChangeProcurementStatusRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Procurement.ProcurementRequestReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.ProcurementValidationController",
+    "Method": "SendToExecution",
+    "RelativePath": "api/ProcurementValidation/{id}/send-to-execution",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.ProcurementValidationController",
+    "Method": "SendToProjectManager",
+    "RelativePath": "api/ProcurementValidation/{id}/send-to-project-manager",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.ProcurementValidationController",
+    "Method": "GetForExecution",
+    "RelativePath": "api/ProcurementValidation/execution",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.ProcurementValidationController",
+    "Method": "GetForProjectManager",
+    "RelativePath": "api/ProcurementValidation/project-manager",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.ProjectsController",
+    "Method": "GetProjects",
+    "RelativePath": "api/Projects",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.ProjectsController",
+    "Method": "CreateProject",
+    "RelativePath": "api/Projects",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "project",
+        "Type": "IntegratedProjectTenderPlatform.Api.Models.Project",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.PurchaseOrdersController",
+    "Method": "Submit",
+    "RelativePath": "api/PurchaseOrders/{id}/submit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.QuotesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Quotes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[System.Collections.Generic.IReadOnlyList\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Quotes.QuoteReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.QuotesController",
+    "Method": "Create",
+    "RelativePath": "api/Quotes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Quotes.CreateQuoteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Quotes.QuoteReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.QuotesController",
+    "Method": "GetById",
+    "RelativePath": "api/Quotes/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Quotes.QuoteReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Quotes.QuoteReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.QuotesController",
+    "Method": "Update",
+    "RelativePath": "api/Quotes/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Quotes.UpdateQuoteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Quotes.QuoteReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.QuotesController",
+    "Method": "Delete",
+    "RelativePath": "api/Quotes/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.QuotesController",
+    "Method": "ConvertToOrder",
+    "RelativePath": "api/Quotes/{id}/convert-to-order",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Orders.OrderReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.QuotesController",
+    "Method": "ConvertToProject",
+    "RelativePath": "api/Quotes/{id}/convert-to-project",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Quotes.QuoteReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.QuotesController",
+    "Method": "ChangeStatus",
+    "RelativePath": "api/Quotes/{id}/status",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Quotes.ChangeQuoteStatusDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Quotes.QuoteReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.UsersController",
+    "Method": "GetAll",
+    "RelativePath": "api/Users",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[System.Collections.Generic.IReadOnlyList\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Users.UserReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.UsersController",
+    "Method": "Create",
+    "RelativePath": "api/Users",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Users.CreateUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Users.UserReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.UsersController",
+    "Method": "GetById",
+    "RelativePath": "api/Users/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Users.UserReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.UsersController",
+    "Method": "Update",
+    "RelativePath": "api/Users/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Users.UpdateUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[IntegratedProjectTenderPlatform.Api.DTOs.Users.UserReadDto, IntegratedProjectTenderPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.UsersController",
+    "Method": "Delete",
+    "RelativePath": "api/Users/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Common.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.UsersController",
+    "Method": "SetActive",
+    "RelativePath": "api/Users/{id}/active",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Users.SetUserActiveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 204
+      }
+    ]
+  },
+  {
+    "ContainingType": "IntegratedProjectTenderPlatform.Api.Controllers.UsersController",
+    "Method": "AssignRole",
+    "RelativePath": "api/Users/{id}/roles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "IntegratedProjectTenderPlatform.Api.DTOs.Users.AssignRoleRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 204
+      }
+    ]
+  }
+]
